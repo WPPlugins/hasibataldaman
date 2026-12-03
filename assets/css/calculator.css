@@ -1,0 +1,109 @@
+.hasibataldaman-calculator {
+	direction: rtl;
+	text-align: right;
+	font-family: inherit;
+	max-width: 640px;
+	margin: 1.5em auto;
+	padding: 1.5em;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	background: #ffffff;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+	box-sizing: border-box;
+}
+
+.hasibataldaman-calculator * {
+	box-sizing: border-box;
+}
+
+.hasibataldaman-title {
+	margin: 0 0 0.5em;
+	font-size: 1.4em;
+	line-height: 1.4;
+}
+
+.hasibataldaman-intro {
+	margin: 0 0 1.2em;
+	color: #475569;
+}
+
+.hasibataldaman-field {
+	margin-bottom: 1em;
+}
+
+.hasibataldaman-field label {
+	display: block;
+	font-weight: 700;
+	margin-bottom: 0.35em;
+}
+
+.hasibataldaman-field input {
+	width: 100%;
+	padding: 0.6em 0.8em;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	font-size: 1em;
+}
+
+.hasibataldaman-field small {
+	display: block;
+	margin-top: 0.3em;
+	color: #64748b;
+}
+
+.hasibataldaman-submit {
+	width: 100%;
+	padding: 0.7em;
+	border: 0;
+	border-radius: 8px;
+	background: #0d6e5f;
+	color: #ffffff;
+	font-size: 1.05em;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.hasibataldaman-submit:hover {
+	background: #0a5a4d;
+}
+
+.hasibataldaman-result {
+	margin-top: 1.2em;
+	padding: 1em;
+	border-radius: 8px;
+	background: #f0fdf4;
+	border: 1px solid #bbf7d0;
+}
+
+.hasibataldaman-pension {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	font-size: 1.15em;
+	margin-bottom: 0.6em;
+}
+
+.hasibataldaman-pension-value {
+	font-size: 1.4em;
+	color: #0d6e5f;
+}
+
+.hasibataldaman-row {
+	display: flex;
+	justify-content: space-between;
+	padding: 0.35em 0;
+	border-top: 1px solid #dcfce7;
+}
+
+.hasibataldaman-note {
+	margin: 1em 0 0;
+	font-size: 0.9em;
+	color: #64748b;
+}
+
+.hasibataldaman-credit {
+	margin: 0.8em 0 0;
+	font-size: 0.85em;
+	text-align: center;
+	color: #94a3b8;
+}
